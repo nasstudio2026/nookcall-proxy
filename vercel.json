@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://nookcall.base44.app/$1"
+    }
+  ]
+}
