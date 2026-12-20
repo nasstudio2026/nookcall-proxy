@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://nookcall.base44.app/:splat"
+  status = 200
+  force = true
